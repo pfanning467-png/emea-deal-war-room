@@ -3,6 +3,7 @@
 import { Plus, X } from "lucide-react";
 import { useRef, useState } from "react";
 import { Dropzone, shrinkImage } from "@/components/dropzone";
+import { Explainer } from "@/components/explainer";
 import { Reinforcement } from "@/components/reinforcement";
 import { LineTester, Stage, type Branch } from "@/components/stage";
 import { Triage } from "@/components/triage";
@@ -99,10 +100,13 @@ export default function Page() {
       ) : (
         <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col gap-5 px-4 py-8 sm:px-6">
           <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
-            <p className="max-w-[60ch] text-[16px] leading-snug font-medium tracking-[-0.01em]">
+            <p className="max-w-[48ch] text-[16px] leading-snug font-medium tracking-[-0.01em]">
               Pre-air error tracking applied to EMEA enterprise deals—blocking unverified claims before they leave the room.
             </p>
-            <button type="button" onClick={openIntake} className={secondary}><Plus size={15} /> Drop your own deal</button>
+            <div className="flex flex-wrap gap-2">
+              <Explainer />
+              <button type="button" onClick={openIntake} className={secondary}><Plus size={15} /> Drop your own deal</button>
+            </div>
           </div>
           {data.notice && <p role="status" className={`rounded-xl border px-4 py-3 text-[13px] font-medium ${TONE.warn}`}>{data.notice}</p>}
 
