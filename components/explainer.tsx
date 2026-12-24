@@ -16,7 +16,7 @@ export function Explainer() {
   return (
     <>
       <button type="button" onClick={show} className={secondary}>
-        <CirclePlay size={15} /> Watch the 70-second explainer
+        <CirclePlay size={15} /> Watch the 6-minute explainer
       </button>
       <dialog
         ref={dialog}
@@ -32,11 +32,11 @@ export function Explainer() {
           </button>
         </div>
         {open && (
-          <video controls autoPlay playsInline poster="/video/explainer-poster.jpg" src="/video/explainer-70s.mp4" className="block aspect-video w-full bg-ink">
+          <video controls autoPlay playsInline poster="/video/explainer-poster.jpg" src="/video/explainer.mp4" className="block aspect-video w-full bg-ink">
             Your browser can&apos;t play this video.
           </video>
         )}
-        <p className="px-5 py-3 text-[13px] text-soft">The screens are from this app. The voice is AI-generated. Unofficial prototype, fictional deals.</p>
+        <p className="px-5 py-3 text-[13px] text-soft">Narration and visuals are AI-generated from Paul&apos;s project notes. Unofficial prototype, fictional deals.</p>
       </dialog>
     </>
   );

@@ -40,4 +40,4 @@ The sample deals were written by hand and have only been through gate 1, which t
 
 ## Credits
 
-Debrief audio in `public/audio` is AI-generated with Kokoro-82M (Apache 2.0). The explainer narration is AI-generated with Kyutai Pocket TTS (CC BY 4.0). Transcripts are in `lib/scenarios.ts`. Fonts are Inter and JetBrains Mono, loaded with `next/font/google`, so the build needs internet access.
+Debrief audio in `public/audio` is AI-generated with Kokoro-82M (Apache 2.0). The explainer video was made with NotebookLM (Gemini Notebook). Transcripts are in `lib/scenarios.ts`. Fonts are Inter and JetBrains Mono, loaded with `next/font/google`, so the build needs internet access.
