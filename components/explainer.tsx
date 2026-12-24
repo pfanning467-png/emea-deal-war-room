@@ -16,7 +16,7 @@ export function Explainer() {
   return (
     <>
       <button type="button" onClick={show} className={secondary}>
-        <CirclePlay size={15} /> Watch the 75-second explainer
+        <CirclePlay size={15} /> Watch the 70-second explainer
       </button>
       <dialog
         ref={dialog}
@@ -32,7 +32,7 @@ export function Explainer() {
           </button>
         </div>
         {open && (
-          <video controls autoPlay playsInline poster="/video/explainer-poster.jpg" src="/video/explainer-75s.mp4" className="block aspect-video w-full bg-ink">
+          <video controls autoPlay playsInline poster="/video/explainer-poster.jpg" src="/video/explainer-70s.mp4" className="block aspect-video w-full bg-ink">
             Your browser can&apos;t play this video.
           </video>
         )}
