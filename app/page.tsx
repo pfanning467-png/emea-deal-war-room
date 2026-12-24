@@ -103,7 +103,7 @@ export default function Page() {
             <p className="max-w-[48ch] text-[16px] leading-snug font-medium tracking-[-0.01em]">
               Pre-air error tracking applied to EMEA enterprise deals—blocking unverified claims before they leave the room.
             </p>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <Explainer />
               <button type="button" onClick={openIntake} className={secondary}><Plus size={15} /> Drop your own deal</button>
             </div>

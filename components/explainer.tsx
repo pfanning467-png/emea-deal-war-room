@@ -2,7 +2,6 @@
 
 import { CirclePlay, X } from "lucide-react";
 import { useRef, useState } from "react";
-import { secondary } from "./ui";
 
 export function Explainer() {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -15,8 +14,8 @@ export function Explainer() {
 
   return (
     <>
-      <button type="button" onClick={show} className={secondary}>
-        <CirclePlay size={15} /> Watch the 6-minute explainer
+      <button type="button" onClick={show} className="inline-flex h-10 items-center justify-center gap-2 rounded-full border border-[#E5C100] bg-[#FFDD33] px-4 text-[14px] font-semibold text-ink shadow-sm hover:bg-[#FFD000]">
+        <CirclePlay size={17} /> Watch the 6-minute explainer
       </button>
       <dialog
         ref={dialog}
