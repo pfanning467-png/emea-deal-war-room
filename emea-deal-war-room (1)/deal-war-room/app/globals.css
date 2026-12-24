@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+@theme {
+  --color-canvas: #f9f9fb;
+  --color-well: #f4f4f6;
+  --color-track: #ececef;
+  --color-ink: #0d0d0d;
+  --color-soft: #5c5c66;
+  --color-muted: #8a8a94;
+  --color-ok: #065f46;
+  --color-ok-bg: #ecfdf5;
+  --color-ok-line: #a7f3d0;
+  --color-warn: #92400e;
+  --color-warn-bg: #fffbeb;
+  --color-warn-line: #fde68a;
+  --color-stop: #991b1b;
+  --color-stop-bg: #fef2f2;
+  --color-stop-line: #fecaca;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.03), 0 4px 16px rgba(0, 0, 0, 0.02);
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  body {
+    @apply bg-canvas font-sans text-[14px] leading-normal text-ink antialiased;
+  }
+  h1,
+  h2 {
+    @apply font-semibold tracking-[-0.02em];
+  }
+  button {
+    @apply cursor-pointer transition-all duration-200 ease-out disabled:cursor-not-allowed;
+  }
+  a {
+    @apply transition-all duration-200 ease-out;
+  }
+  button:focus-visible,
+  a:focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
+.reveal {
+  animation: reveal 0.2s ease-out both;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
